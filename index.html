@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pet Adoption Center</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Pet Adoption</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#banner">Home</a>
+        <a href="#adopt">Adopt</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#shop">Shop</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="cart" id="cartBtn">Cart (<span id="cartCount">0</span>)</div>
+    </div>
+  </header>
+
+  <!-- BANNER / SLIDER -->
+  <section id="banner" class="banner">
+    <div class="slider" id="slider">
+      <div class="slide active" style="background-image:url('images/banner1.jpg')">
+        <div class="slide-caption">
+          <h1>Find Your New Best Friend</h1>
+          <p>Rescue. Love. Adopt.</p>
+          <a href="#adopt" class="btn">See Pets</a>
+        </div>
+      </div>
+      <div class="slide" style="background-image:url('images/banner2.jpg')">
+        <div class="slide-caption">
+          <h1>Give Them a Home</h1>
+          <p>Every pet deserves a chance.</p>
+          <a href="#adopt" class="btn">Adopt Now</a>
+        </div>
+      </div>
+      <div class="slide" style="background-image:url('images/banner3.jpg')">
+        <div class="slide-caption">
+          <h1>Join Our Community</h1>
+          <p>Support rescue efforts and share love.</p>
+          <a href="#contact" class="btn">Contact Us</a>
+        </div>
+      </div>
+
+      <button class="slider-control prev" id="prevSlide">&#10094;</button>
+      <button class="slider-control next" id="nextSlide">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- ADOPT (sample pets) -->
+  <section id="adopt" class="container section">
+    <h2>Available for Adoption</h2>
+    <div class="cards" id="petList">
+      <!-- Example card -->
+      <div class="card">
+        <img src="images/dog1.jpg" alt="banner" />
+        <div class="card-body">
+          <h3>Buddy</h3>
+          <p>2 years old, friendly and playful.</p>
+          <div class="card-actions">
+            <button class="btn adopt-btn" data-id="pet1" data-name="Buddy" data-price="50">Adopt (\$50)</button>
+            <button class="btn view-btn" data-src="images/dog1.jpg" data-name="Buddy">View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/cat1.jpg" alt="Whiskers" />
+        <div class="card-body">
+          <h3>Whiskers</h3>
+          <p>3 years old, loves cuddles.</p>
+          <div class="card-actions">
+            <button class="btn adopt-btn" data-id="pet2" data-name="Whiskers" data-price="40">Adopt (\$40)</button>
+            <button class="btn view-btn" data-src="images/cat1.jpg" data-name="Whiskers">View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/dog2.jpg" alt="Ruby" />
+        <div class="card-body">
+          <h3>Ruby</h3>
+          <p>1 year old, energetic and sweet.</p>
+          <div class="card-actions">
+            <button class="btn adopt-btn" data-id="pet3" data-name="Ruby" data-price="60">Adopt (\$60)</button>
+            <button class="btn view-btn" data-src="images/dog2.jpg" data-name="Ruby">View</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="container section">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="images/dog1.jpg" alt="Buddy" class="gallery-item" data-caption="Buddy" />
+      <img src="images/cat1.jpg" alt="Whiskers" class="gallery-item" data-caption="Whiskers" />
+      <img src="images/dog2.jpg" alt="Ruby" class="gallery-item" data-caption="Ruby" />
+      <img src="images/dog3.jpg" alt="Happy Pet" class="gallery-item" data-caption="Tommy" />
+    </div>
+  </section>
+
+  <!-- SHOP / E-COMMERCE -->
+  <section id="shop" class="container section">
+    <h2>Shop</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/kit.jpg" alt="Starter Kit" />
+        <div class="card-body">
+          <h3>Starter Kit</h3>
+          <p>Everything a new pet needs.</p>
+          <div class="card-actions">
+            <button class="btn add-to-cart" data-id="item1" data-name="Starter Kit" data-price="25">Add (\$25)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/toy.jpg" alt="Toy" />
+        <div class="card-body">
+          <h3>Fun Toy</h3>
+          <p>Keep them entertained.</p>
+          <div class="card-actions">
+            <button class="btn add-to-cart" data-id="item2" data-name="Fun Toy" data-price="10">Add (\$10)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/food.jpg" alt="Food" />
+        <div class="card-body">
+          <h3>Premium Food</h3>
+          <p>Healthy and nutritious.</p>
+          <div class="card-actions">
+            <button class="btn add-to-cart" data-id="item3" data-name="Premium Food" data-price="15">Add (\$15)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+<!-- CONTACT -->
+<section id="contact" class="container section">
+  <h2>Contact Us</h2>
+
+  <!-- Our Contact Details -->
+  <div class="contact-details">
+    <p><strong>Phone:</strong> +91 9392019452</p><br>
+    <p><strong>Email:</strong> balajashu59@gmail.com</p><br>
+    <p><strong>Address:</strong> 123 Pet Street, Hyderabad, Telangana, India</p><br>
+  </div>
+
+
+
+
+  <!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+
+    <!-- About -->
+    <div class="footer-about">
+      <h3>Pet Adoption Center</h3>
+      <p>We are dedicated to rescuing, rehabilitating, and rehoming pets in need. Every adoption helps us save more lives and bring joy to families.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#banner">Home</a></li>
+        <li><a href="#adopt">Adopt</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Email:</strong> info@petadoptioncenter.com</p>
+      <p><strong>Address:</strong> 123 Pet Street, Hyderabad, Telangana, India</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="#" aria-label="facebook">Facebook</a> |
+      <a href="#" aria-label="instagram">Instagram</a> |
+      <a href="#" aria-label="twitter">Twitter</a>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Pet Adoption Center. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <!-- MODALS -->
+  <!-- Image modal -->
+  <div id="imageModal" class="modal">
+    <span class="modal-close" id="modalClose">&times;</span>
+    <img class="modal-content" id="modalImage" />
+    <div id="modalCaption"></div>
+    <button class="modal-nav prev" id="modalPrev">&#10094;</button>
+    <button class="modal-nav next" id="modalNext">&#10095;</button>
+  </div>
+
+  <!-- Cart modal -->
+  <div id="cartModal" class="modal cart-modal">
+    <span class="modal-close" id="cartClose">&times;</span>
+    <h3>Your Cart</h3>
+    <div id="cartItems"></div>
+    <div class="cart-total">Total: $<span id="cartTotal">0</span></div>
+    <button id="checkoutBtn" class="btn">Checkout</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
